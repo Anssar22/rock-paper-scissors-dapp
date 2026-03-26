@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-glow glow1"></div>
+  <div class="background-glow glow2"></div>
+
+  <main class="app">
+    <section class="card">
+      <p class="badge">Blockchain Game</p>
+      <h1>Rock Paper Scissors</h1>
+      <p class="subtitle">Play on BNB Testnet with MetaMask</p>
+
+      <div class="wallet-box">
+        <span class="label">Connected wallet</span>
+        <span id="walletAddress">not connected</span>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-label">Wins</span>
+          <span id="winsCount" class="stat-value">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Loses</span>
+          <span id="lossesCount" class="stat-value">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Draws</span>
+          <span id="drawsCount" class="stat-value">0</span>
+        </div>
+      </div>
+
+      <div class="bet-box">
+        <span>Your move</span>
+        <small>Choose one option and confirm the transaction</small>
+      </div>
+
+      <div class="choices">
+        <button id="rock" class="choice-btn rock">
+          <span class="emoji">🪨</span>
+          <span>Rock</span>
+        </button>
+
+        <button id="scissors" class="choice-btn scissors">
+          <span class="emoji">✂️</span>
+          <span>Scissors</span>
+        </button>
+
+        <button id="paper" class="choice-btn paper">
+          <span class="emoji">📄</span>
+          <span>Paper</span>
+        </button>
+      </div>
+
+      <div class="actions">
+        <button id="getGamePlayed" class="result-btn">Get Result</button>
+        <button id="resetStats" class="reset-btn" type="button">Reset Stats</button>
+      </div>
+
+      <div id="statusBox" class="status-box hidden">
+        Waiting for transaction...
+      </div>
+
+      <div id="resultCard" class="result-card">
+        <p class="result-title">Game result</p>
+        <pre id="result">No saved result yet. Play first.</pre>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
